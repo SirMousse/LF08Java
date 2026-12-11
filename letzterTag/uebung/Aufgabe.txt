@@ -1,0 +1,1088 @@
+/*
+ * =====================================================================
+ *                  JAVA - WEIHNACHTSCHALLENGE
+ *                     Chaos am Nordpol
+ * =====================================================================
+ *
+ * DIE GESCHICHTE:
+ *
+ * Am Nordpol herrscht absolutes Chaos!
+ * Der Weihnachtsmann betreibt seine Geschenkverwaltung auf Windows 98.
+ * Die Elfen sind im Streik, die Rentiere brauchen ein Softwareupdate
+ * und der Grinch versucht, Weihnachten zu sabotieren.
+ *
+ * Du wurdest als Java-Entwickler eingestellt, um das neue
+ * Nordpol Management System (NMS) zu entwickeln.
+ *
+ * Deine Mission: Rette Weihnachten mit objektorientierter Programmierung!
+ *
+ * LERNZIELE:
+ *
+ * - Klassen und Objekte
+ * - Attribute und Konstruktoren
+ * - Getter und Setter
+ * - Kapselung
+ * - Vererbung
+ * - extends und super
+ * - Methoden überschreiben mit @Override
+ * - Polymorphie
+ * - Abstraktion
+ * - Arrays und Schleifen
+ *
+ * WICHTIG:
+ *
+ * Alle Aufgaben bauen aufeinander auf!
+ * Erweitere dein bestehendes Programm mit jedem neuen Level.
+ * Teste nach jedem Level deine Implementierung in der Main.
+ *
+ *
+ * =====================================================================
+ * LEVEL 1 - Die digitale Geschenkewerkstatt
+ * Schwierigkeit: Einfach
+ * Thema: Klassen, Objekte, Konstruktoren und Getter
+ * =====================================================================
+ *
+ * Der Weihnachtsmann hat seine Excel-Tabelle mit allen Geschenken
+ * verloren. Angeblich hat ein Rentier die Festplatte gefressen.
+ *
+ * Wir benötigen dringend eine digitale Geschenkverwaltung!
+ *
+ * AUFGABE 1.1:
+ *
+ * Erstelle ein Package namens "weihnachten".
+ * Erstelle darin die Klasse Geschenk.
+ *
+ * Ein Geschenk besitzt folgende Attribute:
+ *
+ * - String name
+ * - String empfaenger
+ * - double gewicht
+ * - boolean verpackt
+ *
+ * Deklariere alle Attribute als private.
+ *
+ *
+ * AUFGABE 1.2:
+ *
+ * Erstelle einen Konstruktor, der den Namen, den Empfänger und
+ * das Gewicht des Geschenks entgegennimmt.
+ *
+ * Ein neues Geschenk ist standardmäßig noch nicht verpackt.
+ *
+ *
+ * AUFGABE 1.3:
+ *
+ * Erstelle Getter für alle Attribute.
+ *
+ * Überlege, wie ein Getter für einen boolean üblicherweise
+ * benannt wird.
+ *
+ *
+ * AUFGABE 1.4:
+ *
+ * Erstelle eine Methode namens informationenAnzeigen().
+ *
+ * Diese Methode soll alle Informationen über das Geschenk
+ * in der Konsole ausgeben.
+ *
+ * Beispiel:
+ *
+ * === Geschenk ===
+ * Name: Gaming-PC
+ * Empfänger: Kevin
+ * Gewicht: 12.5 kg
+ * Verpackt: false
+ *
+ *
+ * AUFGABE 1.5:
+ *
+ * Erstelle in deiner Main mindestens drei Geschenkobjekte.
+ * Teste die Getter und die Methode informationenAnzeigen().
+ *
+ * Nerdige Geschenkideen:
+ *
+ * - RTX 5090
+ * - Ein funktionierender Drucker
+ * - 64 GB RAM
+ * - Ein bugfreies Java-Programm
+ * - Ein USB-Stick mit unendlichem Speicherplatz
+ * - Eine lebenslange Stack Overflow Mitgliedschaft
+ * - Ein WLAN-Kabel
+ *
+ *
+ * =====================================================================
+ * LEVEL 2 - Kevin hat die Geschenkedatenbank gehackt
+ * Schwierigkeit: Einfach
+ * Thema: Setter, Kapselung und Validierung
+ * =====================================================================
+ *
+ * Ein Elf hat versehentlich ein Geschenk mit einem Gewicht
+ * von -500 kg eingetragen.
+ *
+ * Seitdem schwebt der Weihnachtsmann samt Schlitten über dem Nordpol.
+ *
+ * Wir müssen unsere Daten besser schützen!
+ *
+ *
+ * AUFGABE 2.1:
+ *
+ * Erweitere die Klasse Geschenk um Setter für:
+ *
+ * - name
+ * - empfaenger
+ * - gewicht
+ *
+ *
+ * AUFGABE 2.2:
+ *
+ * Baue Sicherheitsprüfungen in deine Setter ein.
+ *
+ * Folgende Regeln müssen eingehalten werden:
+ *
+ * - Der Name darf nicht null oder leer sein.
+ * - Der Empfänger darf nicht null oder leer sein.
+ * - Das Gewicht muss größer als 0 sein.
+ *
+ * Ungültige Werte sollen nicht übernommen werden.
+ * Gib stattdessen eine passende Fehlermeldung aus.
+ *
+ * Beispiel:
+ *
+ * FEHLER: Geschenke können keine negative Masse besitzen!
+ * Wir sind am Nordpol, nicht in der Quantenphysik!
+ *
+ * Achte darauf, dass auch über den Konstruktor keine ungültigen
+ * Geschenkobjekte erzeugt werden können.
+ *
+ *
+ * AUFGABE 2.3:
+ *
+ * Erstelle eine Methode namens verpacken().
+ *
+ * Diese Methode soll:
+ *
+ * - Prüfen, ob das Geschenk bereits verpackt ist.
+ * - Falls nicht, das Attribut verpackt auf true setzen.
+ * - Eine passende Meldung ausgeben.
+ *
+ * Beispiel:
+ *
+ * Gaming-PC wurde erfolgreich verpackt!
+ *
+ * Bei einem erneuten Aufruf:
+ *
+ * FEHLER: Dieses Geschenk ist bereits verpackt!
+ * Wir haben kein unendliches Geschenkpapier!
+ *
+ *
+ * AUFGABE 2.4:
+ *
+ * Erstelle eine Methode namens auspacken().
+ *
+ * Ein verpacktes Geschenk soll wieder ausgepackt werden können.
+ * Ein unverpacktes Geschenk kann nicht erneut ausgepackt werden.
+ *
+ *
+ * AUFGABE 2.5:
+ *
+ * Teste in deiner Main bewusst ungültige Werte.
+ *
+ * Versuche beispielsweise:
+ *
+ * - Ein negatives Gewicht zu setzen.
+ * - Einen leeren Namen zu setzen.
+ * - Ein Geschenk zweimal zu verpacken.
+ * - Ein Geschenk zweimal auszupacken.
+ *
+ *
+ * VERSTÄNDNISFRAGEN:
+ *
+ * 1. Warum sind unsere Attribute private?
+ * 2. Warum verwenden wir Getter und Setter?
+ * 3. Warum ist ein öffentlicher Setter für verpackt nicht notwendig?
+ * 4. Was versteht man unter Kapselung?
+ *
+ *
+ * =====================================================================
+ * LEVEL 3 - Die Mitarbeiter des Nordpols
+ * Schwierigkeit: Mittel
+ * Thema: Vererbung, extends und super
+ * =====================================================================
+ *
+ * Der Weihnachtsmann benötigt eine digitale Personalverwaltung.
+ *
+ * Seine Mitarbeiter bestehen aus Elfen, Rentieren und ihm selbst.
+ * Alle besitzen gemeinsame Eigenschaften und Fähigkeiten.
+ *
+ * Anstatt alles mehrfach zu programmieren, nutzen wir Vererbung!
+ *
+ *
+ * AUFGABE 3.1:
+ *
+ * Erstelle die Oberklasse NordpolMitarbeiter.
+ *
+ * Attribute:
+ *
+ * - private String name
+ * - private int energie
+ *
+ * Die Energie darf nur zwischen 0 und 100 liegen.
+ *
+ * Erstelle:
+ *
+ * - Einen Konstruktor
+ * - Getter
+ * - Setter mit passenden Sicherheitsprüfungen
+ *
+ *
+ * AUFGABE 3.2:
+ *
+ * Ergänze folgende Methoden in der Oberklasse:
+ *
+ * vorstellen()
+ *
+ * Gibt den Namen und die aktuelle Energie des Mitarbeiters aus.
+ *
+ * Beispiel:
+ *
+ * Hallo, ich bin Debug-Dieter!
+ * Mein aktueller Akkustand beträgt 80 Prozent.
+ *
+ *
+ * pauseMachen()
+ *
+ * Erhöht die Energie des Mitarbeiters um 20 Punkte.
+ * Die Energie darf dabei niemals über 100 steigen.
+ *
+ * Beispiel:
+ *
+ * Debug-Dieter macht eine Kaffeepause.
+ * Energie wurde wiederhergestellt.
+ * Koffein.exe erfolgreich gestartet!
+ *
+ *
+ * AUFGABE 3.3:
+ *
+ * Erstelle die Unterklasse Elf.
+ *
+ * Diese Klasse soll von NordpolMitarbeiter erben.
+ *
+ * Zusätzliches Attribut:
+ *
+ * - private int produzierteGeschenke
+ *
+ * Erstelle:
+ *
+ * - Einen passenden Konstruktor mit super(...)
+ * - Getter und gegebenenfalls Setter
+ * - Die eigene Methode geschenkeBauen()
+ *
+ * Bei jedem Aufruf von geschenkeBauen() soll die Anzahl der
+ * produzierten Geschenke um 1 erhöht werden.
+ *
+ * Beispiel:
+ *
+ * Debug-Dieter baut einen Gaming-PC mit RGB-Beleuchtung!
+ * Produzierte Geschenke: 1
+ *
+ *
+ * AUFGABE 3.4:
+ *
+ * Erstelle die Unterklasse Rentier.
+ *
+ * Diese Klasse soll ebenfalls von NordpolMitarbeiter erben.
+ *
+ * Zusätzliches Attribut:
+ *
+ * - private double flugGeschwindigkeit
+ *
+ * Erstelle:
+ *
+ * - Einen passenden Konstruktor mit super(...)
+ * - Getter und Setter
+ * - Die eigene Methode fliegen()
+ *
+ * Beispiel:
+ *
+ * Rudolf RTX aktiviert seinen Hyperspace-Antrieb!
+ * Geschwindigkeit: 900 km/h
+ * NVIDIA DLSS für Rentiere aktiviert!
+ *
+ *
+ * AUFGABE 3.5:
+ *
+ * Erstelle die Unterklasse Weihnachtsmann.
+ *
+ * Auch diese Klasse soll von NordpolMitarbeiter erben.
+ *
+ * Zusätzliches Attribut:
+ *
+ * - private int anzahlKekse
+ *
+ * Erstelle:
+ *
+ * - Einen passenden Konstruktor mit super(...)
+ * - Getter und Setter
+ * - Die eigene Methode geschenkeVerteilen()
+ *
+ * Beispiel:
+ *
+ * Santa.exe verteilt Geschenke!
+ * Weihnachtsprotokoll erfolgreich ausgeführt.
+ *
+ * Ergänze außerdem eine Methode kekseEssen().
+ *
+ * Beim Essen eines Kekses soll:
+ *
+ * - Die Anzahl der Kekse um 1 sinken.
+ * - Die Energie um 10 steigen (maximal 100).
+ * - Geprüft werden, ob überhaupt Kekse vorhanden sind.
+ *
+ * Beispiel:
+ *
+ * Santa.exe hat einen Keks gegessen.
+ * Cookie erfolgreich akzeptiert!
+ *
+ *
+ * AUFGABE 3.6:
+ *
+ * Erstelle in deiner Main jeweils ein Objekt der Klassen:
+ *
+ * - Elf
+ * - Rentier
+ * - Weihnachtsmann
+ *
+ * Teste sowohl die geerbten als auch die eigenen Methoden.
+ *
+ *
+ * VERSTÄNDNISFRAGEN:
+ *
+ * 1. Was bedeutet extends?
+ * 2. Warum verwenden wir super(...) im Konstruktor?
+ * 3. Welche Methoden erbt ein Elf?
+ * 4. Warum kann ein Elf nicht automatisch fliegen?
+ * 5. Warum greifen wir über Getter auf private Attribute
+ *    der Oberklasse zu?
+ *
+ *
+ * =====================================================================
+ * LEVEL 4 - Jeder arbeitet anders
+ * Schwierigkeit: Mittel
+ * Thema: Methoden überschreiben, @Override und super
+ * =====================================================================
+ *
+ * Jeder Mitarbeiter am Nordpol hat eine andere Aufgabe.
+ *
+ * Ein Rentier kann schließlich keinen Gaming-PC zusammenbauen.
+ * Zumindest nicht ohne entsprechende Weiterbildung.
+ *
+ *
+ * AUFGABE 4.1:
+ *
+ * Ergänze in der Oberklasse NordpolMitarbeiter die Methode:
+ *
+ * public void arbeiten()
+ *
+ * Diese Methode soll zunächst eine allgemeine Meldung ausgeben.
+ *
+ * Beispiel:
+ *
+ * Mitarbeiter führt eine Tätigkeit aus.
+ *
+ *
+ * AUFGABE 4.2:
+ *
+ * Überschreibe die Methode arbeiten() in allen Unterklassen.
+ *
+ * Verwende dabei die Annotation @Override.
+ *
+ * Die Methode arbeiten() soll abhängig von der Unterklasse
+ * die entsprechende eigene Methode aufrufen:
+ *
+ * Elf:
+ * - geschenkeBauen()
+ *
+ * Rentier:
+ * - fliegen()
+ *
+ * Weihnachtsmann:
+ * - geschenkeVerteilen()
+ *
+ *
+ * AUFGABE 4.3:
+ *
+ * Arbeit kostet Energie!
+ *
+ * Folgende Tätigkeiten verbrauchen Energie:
+ *
+ * - Elf:              10 Energiepunkte
+ * - Rentier:          20 Energiepunkte
+ * - Weihnachtsmann:   15 Energiepunkte
+ *
+ * Ergänze die Energieprüfung und den Energieverbrauch direkt
+ * in den jeweiligen Tätigkeitsmethoden.
+ *
+ * Dadurch wird auch dann Energie verbraucht, wenn die Methode
+ * direkt und nicht über arbeiten() aufgerufen wird.
+ *
+ * Ein Mitarbeiter darf nur arbeiten, wenn er ausreichend
+ * Energie besitzt.
+ *
+ * Die Energie darf niemals negativ werden.
+ *
+ * Beispiel:
+ *
+ * Rudolf RTX möchte fliegen.
+ * FEHLER: Akku zu niedrig!
+ * Bitte Rentier an die Ladestation anschließen!
+ *
+ *
+ * AUFGABE 4.4:
+ *
+ * Überschreibe zusätzlich die Methode vorstellen()
+ * in allen Unterklassen.
+ *
+ * Verwende super.vorstellen(), um die ursprüngliche Methode
+ * der Oberklasse aufzurufen.
+ *
+ * Ergänze anschließend die individuellen Informationen
+ * der jeweiligen Unterklasse.
+ *
+ * Beispiel für ein Rentier:
+ *
+ * Hallo, ich bin Rudolf RTX!
+ * Meine Energie beträgt 80 Prozent.
+ * Meine Fluggeschwindigkeit beträgt 900 km/h.
+ * Mein rotes Nasenlicht unterstützt Raytracing!
+ *
+ *
+ * AUFGABE 4.5:
+ *
+ * Teste alle überschriebenen Methoden in deiner Main.
+ *
+ * Lasse einen Mitarbeiter so lange arbeiten, bis seine
+ * Energie nicht mehr ausreicht.
+ *
+ * Lasse ihn anschließend eine Pause machen und erneut arbeiten.
+ *
+ *
+ * VERSTÄNDNISFRAGEN:
+ *
+ * 1. Was bedeutet Methoden überschreiben?
+ * 2. Wofür verwenden wir @Override?
+ * 3. Was ist der Unterschied zwischen super(...) und
+ *    super.vorstellen()?
+ *
+ *
+ * =====================================================================
+ * LEVEL 5 - Die polymorphe Weihnachtsarmee
+ * Schwierigkeit: Mittel bis schwierig
+ * Thema: Polymorphie, Upcasting, Arrays und Schleifen
+ * =====================================================================
+ *
+ * Der Weihnachtsmann möchte nicht jeden Mitarbeiter einzeln
+ * zur Arbeit auffordern.
+ *
+ * Dafür ist er viel zu beschäftigt mit Keksen und Netflix.
+ *
+ * Wir benötigen eine gemeinsame Mitarbeiterverwaltung!
+ *
+ *
+ * AUFGABE 5.1:
+ *
+ * Erstelle in deiner Main mehrere Mitarbeiterobjekte.
+ *
+ * Verwende als Referenztyp NordpolMitarbeiter und als
+ * tatsächlichen Objekttyp die jeweiligen Unterklassen.
+ *
+ * Beispiel:
+ *
+ * NordpolMitarbeiter mitarbeiter1 = new Elf(...);
+ * NordpolMitarbeiter mitarbeiter2 = new Rentier(...);
+ *
+ * Dieses Vorgehen nennt man Upcasting.
+ *
+ * Rufe anschließend die Methode arbeiten() auf.
+ *
+ * Beobachte, welche Implementierung ausgeführt wird.
+ *
+ *
+ * AUFGABE 5.2:
+ *
+ * Erstelle ein Array vom Typ NordpolMitarbeiter[].
+ *
+ * Speichere darin mindestens fünf unterschiedliche Mitarbeiter.
+ *
+ * Namensvorschläge:
+ *
+ * - Debug-Dieter          (Elf)
+ * - Stackoverflow-Stefan  (Elf)
+ * - Rudolf RTX            (Rentier)
+ * - Turbo-Rüdiger         (Rentier)
+ * - Santa.exe             (Weihnachtsmann)
+ *
+ *
+ * AUFGABE 5.3:
+ *
+ * Durchlaufe das Array mit einer normalen For-Schleife.
+ *
+ * Rufe für jeden Mitarbeiter die Methode vorstellen() auf.
+ *
+ *
+ * AUFGABE 5.4:
+ *
+ * Durchlaufe das Array mit einer For-Each-Schleife.
+ *
+ * Rufe für jeden Mitarbeiter die Methode arbeiten() auf.
+ *
+ * WICHTIG:
+ *
+ * Verwende keine if-Abfragen oder instanceof, um herauszufinden,
+ * um welchen Mitarbeitertyp es sich handelt.
+ *
+ * Java soll selbst entscheiden, welche überschriebene Methode
+ * ausgeführt wird.
+ *
+ *
+ * AUFGABE 5.5:
+ *
+ * Simuliere einen vollständigen Arbeitstag am Nordpol.
+ *
+ * Ablauf:
+ *
+ * 1. Alle Mitarbeiter stellen sich vor.
+ * 2. Alle Mitarbeiter arbeiten.
+ * 3. Alle Mitarbeiter arbeiten erneut.
+ * 4. Alle Mitarbeiter machen eine Pause.
+ * 5. Alle Mitarbeiter arbeiten erneut.
+ * 6. Alle Mitarbeiter stellen sich erneut vor.
+ *
+ * Überprüfe, ob sich die Energie und die individuellen
+ * Attribute korrekt verändert haben.
+ *
+ *
+ * AUFGABE 5.6:
+ *
+ * Teste die Grenzen der Polymorphie.
+ *
+ * Versuche über eine Referenz vom Typ NordpolMitarbeiter
+ * die Methode fliegen() aufzurufen.
+ *
+ * Warum funktioniert das nicht, obwohl sich hinter der
+ * Referenz möglicherweise ein Rentier befindet?
+ *
+ *
+ * MERKSATZ:
+ *
+ * Der Referenztyp entscheidet, welche Methoden wir
+ * aufrufen dürfen.
+ *
+ * Der tatsächliche Objekttyp entscheidet bei überschriebenen
+ * Objektmethoden, welche Implementierung ausgeführt wird.
+ *
+ *
+ * =====================================================================
+ * LEVEL 6 - Der abstrakte Mitarbeiter
+ * Schwierigkeit: Schwierig
+ * Thema: Abstraktion und abstrakte Klassen
+ * =====================================================================
+ *
+ * Der Weihnachtsmann hat festgestellt, dass ein allgemeiner
+ * NordpolMitarbeiter ohne konkrete Tätigkeit keinen Sinn ergibt.
+ *
+ * Jeder Mitarbeiter soll einen konkreten Beruf besitzen.
+ *
+ * Wir benötigen eine abstrakte Oberklasse!
+ *
+ *
+ * AUFGABE 6.1:
+ *
+ * Verwandle die Klasse NordpolMitarbeiter in eine abstrakte Klasse.
+ *
+ * Verwende dafür das Schlüsselwort abstract.
+ *
+ * Überprüfe anschließend, ob du noch direkt ein Objekt
+ * vom Typ NordpolMitarbeiter erzeugen kannst.
+ *
+ *
+ * AUFGABE 6.2:
+ *
+ * Verwandle die Methode arbeiten() in eine abstrakte Methode.
+ *
+ * Eine abstrakte Methode besitzt keinen Methodenrumpf.
+ *
+ * Jede konkrete Unterklasse muss nun eine passende
+ * Implementierung dieser Methode besitzen.
+ *
+ * Deine bisherigen Unterklassen sollten diese Voraussetzung
+ * bereits erfüllen.
+ *
+ *
+ * AUFGABE 6.3:
+ *
+ * Ergänze eine weitere abstrakte Methode namens
+ * getBerufsbezeichnung().
+ *
+ * Diese Methode soll einen String zurückgeben.
+ *
+ * Implementiere sie in allen Unterklassen.
+ *
+ * Mögliche Berufsbezeichnungen:
+ *
+ * Elf:
+ * - Senior Geschenkentwickler
+ *
+ * Rentier:
+ * - Hyperdrive Transport Engineer
+ *
+ * Weihnachtsmann:
+ * - Chief Christmas Officer
+ *
+ *
+ * AUFGABE 6.4:
+ *
+ * Ergänze die Methode vorstellen() der Oberklasse so,
+ * dass zusätzlich die Berufsbezeichnung ausgegeben wird.
+ *
+ * Verwende dafür die abstrakte Methode getBerufsbezeichnung().
+ *
+ * Überlege, warum das funktioniert, obwohl die Oberklasse
+ * selbst keine Implementierung dieser Methode besitzt.
+ *
+ *
+ * AUFGABE 6.5:
+ *
+ * Teste erneut das polymorphe Array aus Level 5.
+ *
+ * Funktionieren alle Schleifen weiterhin?
+ *
+ * Warum kann ein Array vom Typ NordpolMitarbeiter existieren,
+ * obwohl die Klasse mittlerweile abstrakt ist?
+ *
+ *
+ * AUFGABE 6.6:
+ *
+ * Der Nordpol benötigt dringend Verstärkung.
+ *
+ * Erstelle eine neue Unterklasse namens WeihnachtsRoboter.
+ *
+ * Der WeihnachtsRoboter erbt von NordpolMitarbeiter.
+ *
+ * Zusätzliche Attribute:
+ *
+ * - private String softwareVersion
+ * - private int verpackteGeschenke
+ *
+ * Erstelle:
+ *
+ * - Einen Konstruktor
+ * - Getter und passende Setter
+ * - Eine eigene Methode systemUpdate()
+ * - Eine eigene Methode geschenkeVerpacken()
+ *
+ * Bei jedem Verpackungsvorgang soll:
+ *
+ * - Geprüft werden, ob mindestens 5 Energiepunkte vorhanden sind.
+ * - Die Anzahl der verpackten Geschenke um 1 steigen.
+ * - Die Energie um 5 sinken.
+ *
+ * Implementiere außerdem alle abstrakten Methoden.
+ *
+ * Beispiel:
+ *
+ * Starte WeihnachtsRoboter X-MAS 9000 ...
+ * Softwareversion: 1.0
+ * Beruf: Automatisierter Geschenkverpacker
+ *
+ * Verpacke Geschenke ...
+ * Geschenk erfolgreich verpackt.
+ *
+ * Systemupdate wird installiert ...
+ * Bitte schalten Sie Weihnachten nicht aus!
+ *
+ *
+ * AUFGABE 6.7:
+ *
+ * Füge einen WeihnachtsRoboter in dein bestehendes
+ * Mitarbeiter-Array ein.
+ *
+ * Die vorhandenen Schleifen dürfen dabei nicht verändert werden.
+ *
+ * Der Roboter soll automatisch mit allen anderen Mitarbeitern
+ * arbeiten, sich vorstellen und Pausen machen können.
+ *
+ *
+ * VERSTÄNDNISFRAGEN:
+ *
+ * 1. Was ist eine abstrakte Klasse?
+ * 2. Was ist eine abstrakte Methode?
+ * 3. Kann eine abstrakte Klasse einen Konstruktor besitzen?
+ * 4. Kann eine abstrakte Klasse normale Methoden besitzen?
+ * 5. Warum können wir kein direktes Objekt einer abstrakten
+ *    Klasse erzeugen?
+ * 6. Warum funktioniert unsere Arbeitsschleife auch mit dem
+ *    neuen WeihnachtsRoboter?
+ *
+ *
+ * =====================================================================
+ * LEVEL 7 - Der Grinch als Endgegner
+ * Schwierigkeit: Sehr schwierig
+ * Thema: Zusammenspiel aller OOP-Konzepte
+ * =====================================================================
+ *
+ * ACHTUNG! SICHERHEITSWARNUNG!
+ *
+ * Der Grinch hat sich mit einem gefälschten Lebenslauf
+ * beim Nordpol beworben.
+ *
+ * Seine Berufsbezeichnung lautet:
+ *
+ * Senior Christmas Destruction Engineer
+ *
+ * Leider hat die Personalabteilung seinen Lebenslauf
+ * nicht richtig gelesen.
+ *
+ *
+ * AUFGABE 7.1:
+ *
+ * Erstelle die Unterklasse Grinch.
+ *
+ * Der Grinch erbt von NordpolMitarbeiter.
+ *
+ * Zusätzliche Attribute:
+ *
+ * - private int gestohleneGeschenke
+ * - private int schlechteLaune
+ *
+ * Die schlechte Laune muss zwischen 0 und 100 liegen.
+ *
+ * Erstelle einen Konstruktor, Getter und passende Setter.
+ *
+ *
+ * AUFGABE 7.2:
+ *
+ * Erstelle eine eigene Methode geschenkeStehlen().
+ *
+ * Bei jedem Aufruf soll:
+ *
+ * - Geprüft werden, ob mindestens 10 Energiepunkte vorhanden sind.
+ * - Die Anzahl gestohlener Geschenke um 1 steigen.
+ * - Die Energie um 10 sinken.
+ * - Die schlechte Laune um 5 sinken (minimal 0).
+ *
+ * Beispiel:
+ *
+ * Grinch.exe stiehlt ein Geschenk!
+ * Weihnachtsstimmung erfolgreich reduziert.
+ * Gestohlene Geschenke: 1
+ *
+ * In diesem Level wird der Diebstahl zunächst nur über
+ * einen Zähler simuliert.
+ *
+ *
+ * AUFGABE 7.3:
+ *
+ * Implementiere alle abstrakten Methoden der Oberklasse.
+ *
+ * Überschreibe außerdem die Methode vorstellen().
+ *
+ * Füge den Grinch anschließend in das Mitarbeiter-Array ein.
+ *
+ *
+ * AUFGABE 7.4:
+ *
+ * Erstelle eine neue Klasse namens NordpolZentrale.
+ *
+ * Diese Klasse soll unsere Mitarbeiter und die Geschenke
+ * aus den vorherigen Levels gemeinsam verwalten.
+ *
+ * Attribute:
+ *
+ * - private Geschenk[] geschenke
+ * - private NordpolMitarbeiter[] mitarbeiter
+ *
+ * Erstelle einen Konstruktor, der beide Arrays entgegennimmt.
+ *
+ *
+ * AUFGABE 7.5:
+ *
+ * Implementiere folgende Methoden in der NordpolZentrale:
+ *
+ *
+ * alleVorstellen()
+ *
+ * - Alle Mitarbeiter stellen sich vor.
+ *
+ *
+ * arbeitstagStarten()
+ *
+ * - Alle Mitarbeiter führen ihre jeweilige Tätigkeit aus.
+ *
+ *
+ * pauseFuerAlle()
+ *
+ * - Alle Mitarbeiter machen eine Pause.
+ *
+ *
+ * alleGeschenkeAnzeigen()
+ *
+ * - Alle Geschenke geben ihre Informationen aus.
+ *
+ *
+ * alleGeschenkeVerpacken()
+ *
+ * - Alle noch nicht verpackten Geschenke werden verpackt.
+ *
+ *
+ * gesamtGewichtBerechnen()
+ *
+ * - Berechnet das Gesamtgewicht aller Geschenke.
+ * - Gibt das Ergebnis als double zurück.
+ *
+ *
+ * verpackteGeschenkeZaehlen()
+ *
+ * - Zählt alle bereits verpackten Geschenke.
+ * - Gibt die Anzahl als int zurück.
+ *
+ *
+ * unverpackteGeschenkeZaehlen()
+ *
+ * - Zählt alle noch nicht verpackten Geschenke.
+ * - Gibt die Anzahl als int zurück.
+ *
+ *
+ * weihnachtenStarten()
+ *
+ * - Führt einen vollständigen Weihnachtsablauf durch.
+ * - Verwendet dafür die bereits vorhandenen Methoden.
+ *
+ *
+ * AUFGABE 7.6:
+ *
+ * Erstelle in deiner Main:
+ *
+ * - Mindestens fünf unterschiedliche Geschenke.
+ * - Mindestens einen Mitarbeiter jeder Unterklasse.
+ * - Ein Array für die Geschenke.
+ * - Ein Array für die Mitarbeiter.
+ * - Ein Objekt der Klasse NordpolZentrale.
+ *
+ * Starte anschließend Weihnachten über die NordpolZentrale.
+ *
+ * Mögliche Konsolenausgabe:
+ *
+ * ========================================
+ *       NORDPOL MANAGEMENT SYSTEM
+ *              Version 1.0
+ * ========================================
+ *
+ * Arbeitstag wird gestartet ...
+ *
+ * Debug-Dieter baut einen Gaming-PC.
+ * Rudolf RTX startet seinen Düsenantrieb.
+ * Santa.exe verteilt Geschenke.
+ * X-MAS 9000 verpackt Geschenke.
+ * Grinch.exe stiehlt ein Geschenk!
+ *
+ * Alle Mitarbeiter machen Pause.
+ *
+ * Geschenke werden verpackt ...
+ *
+ * Gesamtgewicht: 42.0 kg
+ * Verpackte Geschenke: 5
+ * Unverpackte Geschenke: 0
+ *
+ * Weihnachten wird gestartet ...
+ *
+ * SYSTEMMELDUNG:
+ *
+ * Weihnachten wurde erfolgreich ausgeführt.
+ * 17 Warnungen.
+ * 0 kritische Fehler.
+ * 42 gegessene Kekse.
+ * 1 verdächtiger Grinch.
+ *
+ * Merry Christmas, Java Developer!
+ *
+ *
+ * =====================================================================
+ * BONUSLEVEL - Weihnachten im Hardcore-Modus
+ * Schwierigkeit: Freiwillig / Fortgeschritten
+ * =====================================================================
+ *
+ * Du hast Weihnachten gerettet, aber dein innerer Nerd
+ * verlangt nach weiteren Herausforderungen?
+ *
+ * Dann versuche dich an folgenden Bonusaufgaben!
+ *
+ *
+ * BONUS 1 - Schlittenüberladung
+ *
+ * Der Schlitten des Weihnachtsmanns kann maximal 100 kg
+ * transportieren.
+ *
+ * Überprüfe vor dem Start, ob das Gesamtgewicht aller
+ * Geschenke innerhalb der erlaubten Grenze liegt.
+ *
+ * Beispiel:
+ *
+ * ERROR 413: Payload Too Large!
+ * Der Weihnachtsmann benötigt mehr RAM ... äh, Rentiere.
+ *
+ *
+ * BONUS 2 - Rentier-Tuning
+ *
+ * Ein Rentier darf maximal 1000 km/h fliegen.
+ * Die Geschwindigkeit darf nicht negativ sein.
+ *
+ * Ergänze entsprechende Sicherheitsprüfungen.
+ *
+ * Beispiel:
+ *
+ * Overclocking fehlgeschlagen!
+ * Rudolf benötigt eine Wasserkühlung.
+ *
+ *
+ * BONUS 3 - Weihnachtsvirus
+ *
+ * Ergänze beim WeihnachtsRoboter ein boolean-Attribut
+ * namens updateErforderlich.
+ *
+ * Der Roboter darf nicht arbeiten, solange ein Update
+ * erforderlich ist.
+ *
+ * Erst durch systemUpdate() soll die Arbeit wieder
+ * freigegeben werden.
+ *
+ * Beispiel:
+ *
+ * Windows Christmas Update wird installiert ...
+ * 99 Prozent abgeschlossen.
+ * Geschätzte Restzeit: 84 Jahre.
+ *
+ *
+ * BONUS 4 - Zufallsgenerator
+ *
+ * Verwende die Klasse Random.
+ *
+ * Jeder Mitarbeiter soll zu Beginn des Arbeitstages
+ * einen zufälligen Energiewert zwischen 0 und 100 erhalten.
+ *
+ * Simuliere anschließend einen vollständigen Arbeitstag.
+ *
+ *
+ * BONUS 5 - Konsolenmenü
+ *
+ * Verwende einen Scanner und erstelle ein interaktives Menü.
+ *
+ * ===== NORDPOL MANAGEMENT SYSTEM =====
+ *
+ * [1] Mitarbeiter anzeigen
+ * [2] Arbeitstag starten
+ * [3] Pause für alle
+ * [4] Geschenke anzeigen
+ * [5] Geschenke verpacken
+ * [6] Gesamtgewicht berechnen
+ * [7] Weihnachten starten
+ * [0] Programm beenden
+ *
+ * Das Menü soll so lange angezeigt werden, bis der
+ * Benutzer das Programm beendet.
+ *
+ * Fange ungültige Eingaben ab.
+ *
+ *
+ * BONUS 6 - Dynamische Geschenkverwaltung
+ *
+ * Ersetze die Arrays in der NordpolZentrale durch ArrayLists.
+ *
+ * Implementiere Methoden, um Mitarbeiter und Geschenke
+ * hinzuzufügen und zu entfernen.
+ *
+ *
+ * BONUS 7 - Der echte Grinch-Angriff
+ *
+ * Der Grinch soll nun tatsächlich Geschenke aus der
+ * Geschenkverwaltung stehlen können.
+ *
+ * Überlege dir, wie der Grinch mit der NordpolZentrale
+ * zusammenarbeiten könnte, ohne die Kapselung zu verletzen.
+ *
+ * Verhindere, dass Geschenke gestohlen werden können,
+ * wenn keine mehr vorhanden sind.
+ *
+ *
+ * BONUS 8 - Interfaces
+ *
+ * Erstelle ein Interface namens Flugfaehig.
+ *
+ * Dieses Interface soll die Methode fliegen() vorschreiben.
+ *
+ * Implementiere das Interface in der Klasse Rentier.
+ *
+ * Erstelle zusätzlich eine Klasse WeihnachtsDrohne,
+ * die ebenfalls Flugfaehig implementiert.
+ *
+ * Die WeihnachtsDrohne muss dabei nicht von
+ * NordpolMitarbeiter erben.
+ *
+ * Überlege, wie du beide Objekttypen über das Interface
+ * gemeinsam verwalten kannst.
+ *
+ *
+ * =====================================================================
+ * ABSCHLUSS - CHECKLISTE
+ * =====================================================================
+ *
+ * Kannst du folgende Begriffe erklären und selbstständig anwenden?
+ *
+ * [ ] Klassen
+ * [ ] Objekte
+ * [ ] Attribute
+ * [ ] Konstruktoren
+ * [ ] this
+ * [ ] Getter
+ * [ ] Setter
+ * [ ] private
+ * [ ] public
+ * [ ] Kapselung
+ * [ ] Validierung
+ * [ ] Vererbung
+ * [ ] Oberklasse
+ * [ ] Unterklasse
+ * [ ] extends
+ * [ ] super(...)
+ * [ ] super.methode()
+ * [ ] @Override
+ * [ ] Methoden überschreiben
+ * [ ] Polymorphie
+ * [ ] Upcasting
+ * [ ] Referenztyp
+ * [ ] Objekttyp
+ * [ ] Abstraktion
+ * [ ] abstract
+ * [ ] Abstrakte Klassen
+ * [ ] Abstrakte Methoden
+ * [ ] Arrays
+ * [ ] For-Schleifen
+ * [ ] For-Each-Schleifen
+ *
+ *
+ * =====================================================================
+ *
+ * ACHIEVEMENT UNLOCKED:
+ *
+ *                 JAVA CHRISTMAS DEVELOPER
+ *
+ * Du hast Weihnachten mit objektorientierter Programmierung gerettet!
+ *
+ * Möge dein Code kompilieren,
+ * deine Schleifen niemals endlos laufen,
+ * deine Referenzen niemals null sein
+ * und dein Kaffee niemals leer werden.
+ *
+ * Frohe Weihnachten und Happy Coding!
+ *
+ * =====================================================================
+ */
